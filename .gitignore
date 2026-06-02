@@ -1,0 +1,14 @@
+# Python cache files
+
+**pycache**/
+*.pyc
+
+# Project data files
+
+expenses.json
+backups/
+
+# IDE files
+
+.vscode/
+.idea/
